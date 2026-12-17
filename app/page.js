@@ -30,6 +30,23 @@ export default function Home() {
         </div>
       </section>
 
+      <section className="wrap promo-section" aria-labelledby="promo-title">
+        <div className="promo-card">
+          <div className="promo-copy">
+            <div className="eyebrow blue">When travel goes sideways</div>
+            <h2 id="promo-title">Turn a stressful travel story into a clear next step.</h2>
+            <p className="muted">See how TravelRightsPro helps travelers organize an ID-verification problem, a missed flight, and lost luggage into a practical evidence file.</p>
+            <div className="buttons"><a className="btn" href="/check">Start free <span>→</span></a><a className="btn secondary" href="#how-it-works">See what’s included</a></div>
+          </div>
+          <div className="promo-video-wrap">
+            <video className="promo-video" controls preload="metadata" playsInline aria-label="TravelRightsPro promotional video">
+              <source src="/travelrightspro-promo.mp4" type="video/mp4" />
+              Your browser does not support the video player.
+            </video>
+          </div>
+        </div>
+      </section>
+
       <section className="ticker"><div className="ticker-inner"><span>FLIGHT DELAYS</span><i>•</i><span>CANCELLATIONS</span><i>•</i><span>BAGGAGE</span><i>•</i><span>REFUNDS</span><i>•</i><span>TRAVEL INSURANCE</span></div></section>
 
       <section className="wrap intro-grid" id="how-it-works">
